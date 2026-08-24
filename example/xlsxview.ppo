@@ -1,0 +1,3323 @@
+#line 120 "\prgsmio\FWH2603\include\FiveWin.ch"
+EXTERNAL FW_GT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+extern errorsys
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+static aFwStack      := {}
+static _fwhtmp_      := nil
+#line 33 "xlsxview.prg"
+STATIC hWbGlobal
+STATIC oBrwGlobal
+STATIC oWndGlobal
+STATIC oTabsGlobal
+STATIC aSheetNames := {}
+STATIC aCache := {}
+STATIC aFormulaCache := {}
+STATIC aAlignCache := {}
+STATIC aColSpanCache := {}
+STATIC aCurColSpan
+STATIC aWidthCache := {}
+STATIC aBoldCache := {}
+STATIC aFontColorCache := {}
+STATIC aBackColorCache := {}
+STATIC aCurBold
+STATIC aCurFontColor
+STATIC aCurBackColor
+STATIC aAlignFileCache := {}
+STATIC aCurAlignFile
+STATIC aCurAlignHeuristic
+STATIC aFontNameCache := {}
+STATIC aFontSizeCache := {}
+STATIC aCurFontName
+STATIC aCurFontSize
+STATIC oFontBoldGlobal
+STATIC aFontObjCache := {}
+STATIC cArchivoGlobal
+STATIC lShowFormulas := .F.
+
+
+STATIC sExpr := ""
+STATIC nExprPos := 1
+STATIC aEvalGrid
+STATIC lEvalOk := .T.
+
+
+
+
+FUNCTION Main( cArchivo )
+
+   LOCAL nHojas, i
+   LOCAL oChk, oBtnSave, oBtnRecalc
+
+   IF cArchivo == NIL
+      cArchivo := "sample.xlsx"
+   ENDIF
+   cArchivoGlobal := cArchivo
+
+   hWbGlobal := XlsxOpen( cArchivo )
+
+   IF hWbGlobal == NIL
+      MsgAlert( "No se pudo abrir " + cArchivo, "Error" )
+      RETURN NIL
+   ENDIF
+
+   nHojas := XlsxSheetCount( hWbGlobal )
+   aSheetNames := {}
+   FOR i := 1 TO nHojas
+      AAdd( aSheetNames, XlsxSheetName( hWbGlobal, i ) )
+   NEXT
+   aCache := {}
+   aFormulaCache := {}
+   aAlignCache := {}
+   aColSpanCache := {}
+   aWidthCache := {}
+   aBoldCache := {}
+   aFontColorCache := {}
+   aBackColorCache := {}
+   aAlignFileCache := {}
+   aFontNameCache := {}
+   aFontSizeCache := {}
+   aFontObjCache := {}
+
+   oWndGlobal := TWindow():New(,,,, "Visor XLSX - " + cArchivo,,,,,,,,,,,, !.F., !.F., !.F., !.F., .F.,, "oWndGlobal",,, 820, 480 )
+
+
+
+
+      oFontBoldGlobal := TFont():New( oWndGlobal:oFont:cFaceName, 0, oWndGlobal:oFont:nHeight,, .T.,,,,,,,,,,,,, )
+
+
+
+      oTabsGlobal := TTabs():New( 10, 10, aSheetNames,  {|nOption,nOldOption| CargarHoja( nOption )},  oWndGlobal, 1, , , .T., , 680, 25, , )
+
+
+
+
+
+      oBtnSave := TButton():New( 10, 700, "Guardar", oWndGlobal, {|| GuardarLibro()}, 90, 25,,, .F., .T., .F.,, .F.,,, .F., "oBtnSave", .F.,, )
+
+
+
+
+
+      oBtnRecalc := TButton():New( 45, 700, "Recalcular", oWndGlobal, {|| RecalcularYRefrescar()}, 90, 25,,, .F., .T., .F.,, .F.,,, .F., "oBtnRecalc", .F.,, )
+
+
+
+
+
+      oChk := TCheckBox():New( 45, 10, "Mostrar formulas", { | u | If( PCount()==0, lShowFormulas, lShowFormulas:= u ) }, oWndGlobal,,,, {|| CargarHoja( oTabsGlobal:nOption )},,,,, .F., .T.,, .F.,, "oChk" )
+
+
+   oWndGlobal:Activate(, oWndGlobal:bLClicked, oWndGlobal:bRClicked, oWndGlobal:bMoved, oWndGlobal:bResized, oWndGlobal:bPainted, oWndGlobal:bKeyDown, oWndGlobal:bInit := { | Self | CargarHoja( 1 ) },,,,,,,,,,, oWndGlobal:bLButtonUp, .F., )
+
+
+
+   XlsxClose( hWbGlobal )
+   If( HB_ISOBJECT( oFontBoldGlobal ), oFontBoldGlobal:End(), ) ; oFontBoldGlobal := nil
+   LiberarFuentesCacheadas()
+
+RETURN NIL
+
+
+
+
+STATIC FUNCTION LiberarFuentesCacheadas()
+
+   LOCAL i
+
+   FOR i := 1 TO Len( aFontObjCache )
+      aFontObjCache[ i ][ 2 ]:End()
+   NEXT
+   aFontObjCache := {}
+
+RETURN NIL
+
+
+
+
+
+STATIC FUNCTION GetSheetData( nSheet, lFormulas )
+
+   LOCAL i, aData
+   LOCAL nFilas, nCols, nRow, nCol, aFila
+   LOCAL cFormula, cValor
+
+   FOR i := 1 TO Len( aCache )
+      IF aCache[ i ][ 1 ] == nSheet .AND. aCache[ i ][ 2 ] == lFormulas
+         RETURN aCache[ i ][ 3 ]
+      ENDIF
+   NEXT
+
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   aData  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         cValor := XlsxCellText( hWbGlobal, nSheet, nRow, nCol )
+         IF lFormulas
+            cFormula := XlsxCellFormula( hWbGlobal, nSheet, nRow, nCol )
+            IF ! Empty( cFormula )
+               cValor := "=" + cFormula
+            ENDIF
+         ENDIF
+         aFila[ nCol ] := cValor
+      NEXT
+      AAdd( aData, aFila )
+   NEXT
+
+   AAdd( aCache, { nSheet, lFormulas, aData } )
+
+   RETURN aData
+
+
+
+
+
+
+STATIC FUNCTION GetSheetFormulas( nSheet )
+
+   LOCAL i, aForm
+   LOCAL nFilas, nCols, nRow, nCol, aFila
+
+   FOR i := 1 TO Len( aFormulaCache )
+      IF aFormulaCache[ i ][ 1 ] == nSheet
+         RETURN aFormulaCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   aForm  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         aFila[ nCol ] := XlsxCellFormula( hWbGlobal, nSheet, nRow, nCol )
+      NEXT
+      AAdd( aForm, aFila )
+   NEXT
+
+   AAdd( aFormulaCache, { nSheet, aForm } )
+
+   RETURN aForm
+
+
+
+
+
+STATIC FUNCTION CargarHoja( nSheet )
+
+   LOCAL aData := GetSheetData( nSheet, lShowFormulas )
+   LOCAL aAlign := GetColumnAlignment( nSheet )
+   LOCAL aWidths := GetColumnWidths( nSheet )
+   LOCAL i
+
+   aCurColSpan       := GetSheetColSpans( nSheet )
+   aCurBold          := GetSheetBold( nSheet )
+   aCurFontColor     := GetSheetFontColor( nSheet )
+   aCurBackColor     := GetSheetBackColor( nSheet )
+   aCurAlignFile     := GetSheetAlignFile( nSheet )
+   aCurAlignHeuristic := aAlign
+   aCurFontName      := GetSheetFontName( nSheet )
+   aCurFontSize      := GetSheetFontSize( nSheet )
+
+   IF oBrwGlobal <> NIL
+      oBrwGlobal:End()
+      oBrwGlobal := NIL
+   ENDIF
+
+
+
+
+
+
+   oBrwGlobal := XbrowseNew( oWndGlobal, 75, 10, -10, -10,,,,,,,,,,,, .F., aData,, .F.,, .T.,, .F., .F. ,,,,, .F., .F., .T., .T.,,,,, .F., .T., "oBrwGlobal", )
+
+   oBrwGlobal:CreateFromCode()
+
+   FOR i := 1 TO Len( oBrwGlobal:aCols )
+      oBrwGlobal:aCols[ i ]:nEditType := 1
+      IF i <= Len( aAlign )
+         oBrwGlobal:aCols[ i ]:nDataStrAlign := IIF( aAlign[ i ], 1, 0 )
+      ENDIF
+
+
+
+
+      IF i <= Len( aWidths ) .AND. aWidths[ i ] > 0
+         oBrwGlobal:aCols[ i ]:nWidth := aWidths[ i ]
+      ENDIF
+
+
+
+
+      oBrwGlobal:aCols[ i ]:bExtend := {| oColSelf | GetColSpanExtend( oColSelf:nCreationOrder ) }
+
+
+
+
+
+
+
+
+      oBrwGlobal:aCols[ i ]:oDataFont :=  {| oColSelf | GetCellFontObjFor( oColSelf:nCreationOrder ) }
+
+
+
+
+      oBrwGlobal:aCols[ i ]:bClrStd :=  {| oBrwSelf, oColSelf | GetCellColorsFor( oColSelf:nCreationOrder ) }
+
+
+
+
+
+
+      oBrwGlobal:aCols[ i ]:bDataStrAlign :=  {| oColSelf | GetCellAlignFor( oColSelf:nCreationOrder ) }
+   NEXT
+
+
+
+
+   oBrwGlobal:Adjust()
+   oBrwGlobal:Refresh()
+
+RETURN NIL
+
+
+
+
+
+
+
+STATIC FUNCTION GetColSpanExtend( nCol )
+
+   LOCAL nRow := oBrwGlobal:nArrayAt
+
+   IF ValType( aCurColSpan ) == "A" .AND. nRow >= 1 .AND. nRow <= Len( aCurColSpan )
+      IF nCol >= 1 .AND. nCol <= Len( aCurColSpan[ nRow ] )
+         RETURN Max( 0, aCurColSpan[ nRow ][ nCol ] - 1 )
+      ENDIF
+   ENDIF
+
+RETURN 0
+
+
+
+
+
+STATIC FUNCTION GetSheetColSpans( nSheet )
+
+   LOCAL i, aGrid
+   LOCAL nCols, nFilas, nRow, nCol, aFila
+
+   FOR i := 1 TO Len( aColSpanCache )
+      IF aColSpanCache[ i ][ 1 ] == nSheet
+         RETURN aColSpanCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   aGrid  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         aFila[ nCol ] := XlsxCellColSpan( hWbGlobal, nSheet, nRow, nCol )
+      NEXT
+      AAdd( aGrid, aFila )
+   NEXT
+
+   AAdd( aColSpanCache, { nSheet, aGrid } )
+
+RETURN aGrid
+
+
+
+
+
+
+STATIC FUNCTION GetColumnWidths( nSheet )
+
+   LOCAL i, aWidths
+   LOCAL nCols, nCol
+
+   FOR i := 1 TO Len( aWidthCache )
+      IF aWidthCache[ i ][ 1 ] == nSheet
+         RETURN aWidthCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols := XlsxMaxCol( hWbGlobal, nSheet )
+   aWidths := Array( nCols )
+
+   FOR nCol := 1 TO nCols
+      aWidths[ nCol ] := XlsxColWidthPx( hWbGlobal, nSheet, nCol )
+   NEXT
+
+   AAdd( aWidthCache, { nSheet, aWidths } )
+
+RETURN aWidths
+
+
+
+
+
+
+STATIC FUNCTION GetCellBoldFor( nCol )
+
+   LOCAL nRow := oBrwGlobal:nArrayAt
+
+   IF ValType( aCurBold ) == "A" .AND. nRow >= 1 .AND. nRow <= Len( aCurBold )
+      IF nCol >= 1 .AND. nCol <= Len( aCurBold[ nRow ] )
+         RETURN aCurBold[ nRow ][ nCol ]
+      ENDIF
+   ENDIF
+
+RETURN .F.
+
+
+
+
+
+
+STATIC FUNCTION GetCellFontObjFor( nCol )
+
+   LOCAL nRow := oBrwGlobal:nArrayAt
+   LOCAL cName := ""
+   LOCAL nSize := -1
+   LOCAL lBold := GetCellBoldFor( nCol )
+
+   IF ValType( aCurFontName ) == "A" .AND. nRow >= 1 .AND. nRow <= Len( aCurFontName )
+      IF nCol >= 1 .AND. nCol <= Len( aCurFontName[ nRow ] )
+         cName := aCurFontName[ nRow ][ nCol ]
+      ENDIF
+   ENDIF
+   IF ValType( aCurFontSize ) == "A" .AND. nRow >= 1 .AND. nRow <= Len( aCurFontSize )
+      IF nCol >= 1 .AND. nCol <= Len( aCurFontSize[ nRow ] )
+         nSize := aCurFontSize[ nRow ][ nCol ]
+      ENDIF
+   ENDIF
+
+   IF Empty( cName ) .OR. nSize <= 0
+
+
+
+
+      RETURN IIF( lBold, oFontBoldGlobal, oWndGlobal:oFont )
+   ENDIF
+
+RETURN GetFontObjFor( cName, nSize, lBold )
+
+
+
+
+
+
+
+STATIC FUNCTION GetFontObjFor( cName, nSize, lBold )
+
+   LOCAL cKey := cName + "|" + hb_ntos( nSize ) + "|" + IIF( lBold, "B", "N" )
+   LOCAL i
+   LOCAL oFont
+
+   FOR i := 1 TO Len( aFontObjCache )
+      IF aFontObjCache[ i ][ 1 ] == cKey
+         RETURN aFontObjCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   IF lBold
+      oFont := TFont():New( cName, 0, -nSize,, .T.,,,,,,,,,,,,, )
+   ELSE
+      oFont := TFont():New( cName, 0, -nSize,,,,,,,,,,,,,,, )
+   ENDIF
+
+   AAdd( aFontObjCache, { cKey, oFont } )
+
+RETURN oFont
+
+STATIC FUNCTION GetCellColorsFor( nCol )
+
+   LOCAL nRow := oBrwGlobal:nArrayAt
+   LOCAL nFore := 0
+   LOCAL nBack := 16777215
+   LOCAL nRGBFore, nRGBBack
+
+   IF ValType( aCurFontColor ) == "A" .AND. nRow >= 1 .AND. nRow <= Len( aCurFontColor )
+      IF nCol >= 1 .AND. nCol <= Len( aCurFontColor[ nRow ] )
+         nRGBFore := aCurFontColor[ nRow ][ nCol ]
+         IF nRGBFore >= 0
+            nFore := RgbIntToColorRef( nRGBFore )
+         ENDIF
+      ENDIF
+   ENDIF
+
+   IF ValType( aCurBackColor ) == "A" .AND. nRow >= 1 .AND. nRow <= Len( aCurBackColor )
+      IF nCol >= 1 .AND. nCol <= Len( aCurBackColor[ nRow ] )
+         nRGBBack := aCurBackColor[ nRow ][ nCol ]
+         IF nRGBBack >= 0
+            nBack := RgbIntToColorRef( nRGBBack )
+         ENDIF
+      ENDIF
+   ENDIF
+
+RETURN { nFore, nBack }
+
+
+
+
+
+
+STATIC FUNCTION RgbIntToColorRef( nRGB24 )
+
+   LOCAL nR := Int( nRGB24 / 65536 ) % 256
+   LOCAL nG := Int( nRGB24 / 256 ) % 256
+   LOCAL nB := nRGB24 % 256
+
+RETURN nRGB( nR, nG, nB )
+
+
+
+
+
+
+
+STATIC FUNCTION GetCellAlignFor( nCol )
+
+   LOCAL nRow := oBrwGlobal:nArrayAt
+   LOCAL nExplicit := 0
+
+   IF ValType( aCurAlignFile ) == "A" .AND. nRow >= 1 .AND. nRow <= Len( aCurAlignFile )
+      IF nCol >= 1 .AND. nCol <= Len( aCurAlignFile[ nRow ] )
+         nExplicit := aCurAlignFile[ nRow ][ nCol ]
+      ENDIF
+   ENDIF
+
+   DO CASE
+      CASE nExplicit == 1
+         RETURN 0
+      CASE nExplicit == 2
+         RETURN 2
+      CASE nExplicit == 3
+         RETURN 1
+      OTHERWISE
+
+
+         IF ValType( aCurAlignHeuristic ) == "A" .AND. nCol <= Len( aCurAlignHeuristic )  .AND. aCurAlignHeuristic[ nCol ]
+            RETURN 1
+         ENDIF
+         RETURN 0
+   ENDCASE
+
+RETURN 0
+
+
+
+
+
+STATIC FUNCTION GetSheetAlignFile( nSheet )
+
+   LOCAL i, aGrid
+   LOCAL nCols, nFilas, nRow, nCol, aFila
+
+   FOR i := 1 TO Len( aAlignFileCache )
+      IF aAlignFileCache[ i ][ 1 ] == nSheet
+         RETURN aAlignFileCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   aGrid  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         aFila[ nCol ] := XlsxCellAlign( hWbGlobal, nSheet, nRow, nCol )
+      NEXT
+      AAdd( aGrid, aFila )
+   NEXT
+
+   AAdd( aAlignFileCache, { nSheet, aGrid } )
+
+RETURN aGrid
+
+
+
+
+
+STATIC FUNCTION GetSheetBold( nSheet )
+
+   LOCAL i, aGrid
+   LOCAL nCols, nFilas, nRow, nCol, aFila
+
+   FOR i := 1 TO Len( aBoldCache )
+      IF aBoldCache[ i ][ 1 ] == nSheet
+         RETURN aBoldCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   aGrid  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         aFila[ nCol ] := XlsxCellBold( hWbGlobal, nSheet, nRow, nCol )
+      NEXT
+      AAdd( aGrid, aFila )
+   NEXT
+
+   AAdd( aBoldCache, { nSheet, aGrid } )
+
+RETURN aGrid
+
+STATIC FUNCTION GetSheetFontColor( nSheet )
+
+   LOCAL i, aGrid
+   LOCAL nCols, nFilas, nRow, nCol, aFila
+
+   FOR i := 1 TO Len( aFontColorCache )
+      IF aFontColorCache[ i ][ 1 ] == nSheet
+         RETURN aFontColorCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   aGrid  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         aFila[ nCol ] := XlsxCellFontColor( hWbGlobal, nSheet, nRow, nCol )
+      NEXT
+      AAdd( aGrid, aFila )
+   NEXT
+
+   AAdd( aFontColorCache, { nSheet, aGrid } )
+
+RETURN aGrid
+
+STATIC FUNCTION GetSheetFontName( nSheet )
+
+   LOCAL i, aGrid
+   LOCAL nCols, nFilas, nRow, nCol, aFila
+
+   FOR i := 1 TO Len( aFontNameCache )
+      IF aFontNameCache[ i ][ 1 ] == nSheet
+         RETURN aFontNameCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   aGrid  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         aFila[ nCol ] := XlsxCellFontName( hWbGlobal, nSheet, nRow, nCol )
+      NEXT
+      AAdd( aGrid, aFila )
+   NEXT
+
+   AAdd( aFontNameCache, { nSheet, aGrid } )
+
+RETURN aGrid
+
+STATIC FUNCTION GetSheetFontSize( nSheet )
+
+   LOCAL i, aGrid
+   LOCAL nCols, nFilas, nRow, nCol, aFila
+
+   FOR i := 1 TO Len( aFontSizeCache )
+      IF aFontSizeCache[ i ][ 1 ] == nSheet
+         RETURN aFontSizeCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   aGrid  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         aFila[ nCol ] := XlsxCellFontSize( hWbGlobal, nSheet, nRow, nCol )
+      NEXT
+      AAdd( aGrid, aFila )
+   NEXT
+
+   AAdd( aFontSizeCache, { nSheet, aGrid } )
+
+RETURN aGrid
+
+STATIC FUNCTION GetSheetBackColor( nSheet )
+
+   LOCAL i, aGrid
+   LOCAL nCols, nFilas, nRow, nCol, aFila
+
+   FOR i := 1 TO Len( aBackColorCache )
+      IF aBackColorCache[ i ][ 1 ] == nSheet
+         RETURN aBackColorCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   aGrid  := {}
+
+   FOR nRow := 1 TO nFilas
+      aFila := Array( nCols )
+      FOR nCol := 1 TO nCols
+         aFila[ nCol ] := XlsxCellBackColor( hWbGlobal, nSheet, nRow, nCol )
+      NEXT
+      AAdd( aGrid, aFila )
+   NEXT
+
+   AAdd( aBackColorCache, { nSheet, aGrid } )
+
+RETURN aGrid
+
+
+
+
+
+
+STATIC FUNCTION GetColumnAlignment( nSheet )
+
+   LOCAL i, aAlign
+   LOCAL nCols, nFilas, nRow, nCol, nTipo, nNumCount, nTotalCount
+
+   FOR i := 1 TO Len( aAlignCache )
+      IF aAlignCache[ i ][ 1 ] == nSheet
+         RETURN aAlignCache[ i ][ 2 ]
+      ENDIF
+   NEXT
+
+   nCols  := XlsxMaxCol( hWbGlobal, nSheet )
+   nFilas := XlsxMaxRow( hWbGlobal, nSheet )
+   aAlign := Array( nCols )
+
+   FOR nCol := 1 TO nCols
+      nNumCount := 0
+      nTotalCount := 0
+      FOR nRow := 1 TO nFilas
+         nTipo := XlsxCellType( hWbGlobal, nSheet, nRow, nCol )
+         IF nTipo <> 0
+            nTotalCount++
+            IF nTipo == 2
+               nNumCount++
+            ENDIF
+         ENDIF
+      NEXT
+      aAlign[ nCol ] := ( nTotalCount > 0 .AND. ( nNumCount / nTotalCount ) >= 0.5 )
+   NEXT
+
+   AAdd( aAlignCache, { nSheet, aAlign } )
+
+RETURN aAlign
+
+
+
+
+
+
+
+STATIC FUNCTION RecalcularYRefrescar()
+
+   RecalcularHoja( oTabsGlobal:nOption )
+   CargarHoja( oTabsGlobal:nOption )
+
+RETURN NIL
+
+
+
+
+
+
+
+STATIC FUNCTION RecalcularHoja( nSheet )
+
+   LOCAL aData := GetSheetData( nSheet, .F. )
+   LOCAL aForm := GetSheetFormulas( nSheet )
+   LOCAL nPass, nRow, nCol
+   LOCAL nRes
+
+   FOR nPass := 1 TO 3
+      FOR nRow := 1 TO Len( aForm )
+         FOR nCol := 1 TO Len( aForm[ nRow ] )
+            IF ! Empty( aForm[ nRow ][ nCol ] )
+               nRes := EvalFormula( aForm[ nRow ][ nCol ], aData )
+               IF lEvalOk
+                  aData[ nRow ][ nCol ] := NumToStr( nRes )
+               ENDIF
+
+
+
+
+            ENDIF
+         NEXT
+      NEXT
+   NEXT
+
+RETURN NIL
+
+
+
+
+
+STATIC FUNCTION GuardarLibro()
+
+   LOCAL hW := XlsxwCreate()
+   LOCAL nSheet, nNewIdx, nRow, nCol
+   LOCAL aData
+   LOCAL nPos := RAt( ".", cArchivoGlobal )
+   LOCAL cOut := IIF( nPos > 0, Left( cArchivoGlobal, nPos - 1 ), cArchivoGlobal ) + "_editado.xlsx"
+
+   FOR nSheet := 1 TO Len( aSheetNames )
+      aData := GetSheetData( nSheet, .F. )
+      nNewIdx := XlsxwAddSheet( hW, aSheetNames[ nSheet ] )
+      FOR nRow := 1 TO Len( aData )
+         FOR nCol := 1 TO Len( aData[ nRow ] )
+            IF ! Empty( aData[ nRow ][ nCol ] )
+               XlsxwSetCell( hW, nNewIdx, nRow, nCol, aData[ nRow ][ nCol ] )
+            ENDIF
+         NEXT
+      NEXT
+   NEXT
+
+   IF XlsxwSave( hW, cOut )
+      MsgAlert( "Guardado como:" + Chr(13) + cOut, "OK" )
+   ELSE
+      MsgAlert( "Error al guardar", "Error" )
+   ENDIF
+
+   XlsxwFree( hW )
+
+RETURN NIL
+
+
+
+
+
+
+
+
+
+
+
+
+
+STATIC FUNCTION EvalFormula( cFormula, aGrid )
+
+   LOCAL nResult
+
+   sExpr := Upper( cFormula )
+   nExprPos := 1
+   aEvalGrid := aGrid
+   lEvalOk := .T.
+
+
+
+
+
+   IF At( "!", sExpr ) > 0
+      lEvalOk := .F.
+      RETURN 0
+   ENDIF
+
+   nResult := ParseExpr()
+
+RETURN nResult
+
+STATIC FUNCTION CurChar()
+   IF nExprPos > Len( sExpr )
+      RETURN ""
+   ENDIF
+RETURN SubStr( sExpr, nExprPos, 1 )
+
+STATIC FUNCTION SkipSpaces()
+   while CurChar() == " "
+      nExprPos++
+   ENDDO
+RETURN NIL
+
+STATIC FUNCTION ParseExpr()
+
+   LOCAL nVal := ParseTerm()
+   LOCAL cOp
+
+   while .T.
+      SkipSpaces()
+      cOp := CurChar()
+      IF cOp == "+"
+         nExprPos++
+         nVal += ParseTerm()
+      ELSEIF cOp == "-"
+         nExprPos++
+         nVal -= ParseTerm()
+      ELSE
+         EXIT
+      ENDIF
+   ENDDO
+
+RETURN nVal
+
+STATIC FUNCTION ParseTerm()
+
+   LOCAL nVal := ParseFactor()
+   LOCAL cOp
+   LOCAL nDiv
+
+   while .T.
+      SkipSpaces()
+      cOp := CurChar()
+      IF cOp == "*"
+         nExprPos++
+         nVal *= ParseFactor()
+      ELSEIF cOp == "/"
+         nExprPos++
+         nDiv := ParseFactor()
+         IF nDiv == 0
+            nVal := 0
+         ELSE
+            nVal := nVal / nDiv
+         ENDIF
+      ELSE
+         EXIT
+      ENDIF
+   ENDDO
+
+RETURN nVal
+
+STATIC FUNCTION ParseFactor()
+
+   LOCAL cCh
+   LOCAL nVal
+   LOCAL cToken
+
+   SkipSpaces()
+   cCh := CurChar()
+
+   IF cCh == "-"
+      nExprPos++
+      RETURN -ParseFactor()
+   ELSEIF cCh == "("
+      nExprPos++
+      nVal := ParseExpr()
+      SkipSpaces()
+      IF CurChar() == ")"
+         nExprPos++
+      ENDIF
+      RETURN nVal
+   ELSEIF ( cCh >= "0" .AND. cCh <= "9" ) .OR. cCh == "."
+      RETURN ParseNumber()
+   ELSEIF cCh >= "A" .AND. cCh <= "Z"
+      cToken := ParseIdent()
+      SkipSpaces()
+      IF CurChar() == "("
+         RETURN ParseFuncCall( cToken )
+      ELSE
+         RETURN CellRefValue( cToken )
+      ENDIF
+   ENDIF
+
+RETURN 0
+
+STATIC FUNCTION ParseNumber()
+
+   LOCAL nStart := nExprPos
+   LOCAL cCh
+
+   while .T.
+      cCh := CurChar()
+      IF ( cCh >= "0" .AND. cCh <= "9" ) .OR. cCh == "."
+         nExprPos++
+      ELSE
+         EXIT
+      ENDIF
+   ENDDO
+
+RETURN Val( SubStr( sExpr, nStart, nExprPos - nStart ) )
+
+STATIC FUNCTION ParseIdent()
+
+   LOCAL nStart := nExprPos
+   LOCAL cCh
+
+   while .T.
+      cCh := CurChar()
+      IF ( cCh >= "A" .AND. cCh <= "Z" ) .OR. ( cCh >= "0" .AND. cCh <= "9" )
+         nExprPos++
+      ELSE
+         EXIT
+      ENDIF
+   ENDDO
+
+RETURN SubStr( sExpr, nStart, nExprPos - nStart )
+
+
+
+
+STATIC FUNCTION CellRefToRowCol( cRef )
+
+   LOCAL i := 1
+   LOCAL nCol := 0
+   LOCAL nRow := 0
+   LOCAL cCh
+
+   while i <= Len( cRef ) .AND. SubStr( cRef, i, 1 ) >= "A" .AND. SubStr( cRef, i, 1 ) <= "Z"
+      nCol := nCol * 26 + ( Asc( SubStr( cRef, i, 1 ) ) - Asc( "A" ) + 1 )
+      i++
+   ENDDO
+   while i <= Len( cRef ) .AND. SubStr( cRef, i, 1 ) >= "0" .AND. SubStr( cRef, i, 1 ) <= "9"
+      nRow := nRow * 10 + Val( SubStr( cRef, i, 1 ) )
+      i++
+   ENDDO
+
+RETURN { nRow, nCol }
+
+STATIC FUNCTION CellRefValue( cRef )
+
+   LOCAL aRC := CellRefToRowCol( cRef )
+   LOCAL nRow := aRC[ 1 ]
+   LOCAL nCol := aRC[ 2 ]
+
+   IF nRow < 1 .OR. nCol < 1 .OR. nRow > Len( aEvalGrid ) .OR. nCol > Len( aEvalGrid[ nRow ] )
+      RETURN 0
+   ENDIF
+   IF Empty( aEvalGrid[ nRow ][ nCol ] )
+      RETURN 0
+   ENDIF
+
+RETURN Val( aEvalGrid[ nRow ][ nCol ] )
+
+
+
+
+
+STATIC FUNCTION ParseFuncCall( cFuncName )
+
+   LOCAL cRange, nArgStart, nColonPos
+   LOCAL aRC1, aRC2, nR1, nR2, nC1, nC2, nR, nC
+   LOCAL nSum := 0, nCount := 0
+   LOCAL nResult := 0
+
+   nExprPos++
+   SkipSpaces()
+   nArgStart := nExprPos
+   while CurChar() <> ")" .AND. CurChar() <> ""
+      nExprPos++
+   ENDDO
+   cRange := SubStr( sExpr, nArgStart, nExprPos - nArgStart )
+   IF CurChar() == ")"
+      nExprPos++
+   ENDIF
+
+   nColonPos := At( ":", cRange )
+   IF nColonPos > 0
+      aRC1 := CellRefToRowCol( Left( cRange, nColonPos - 1 ) )
+      aRC2 := CellRefToRowCol( SubStr( cRange, nColonPos + 1 ) )
+   ELSE
+      aRC1 := CellRefToRowCol( cRange )
+      aRC2 := aRC1
+   ENDIF
+
+   nR1 := Min( aRC1[ 1 ], aRC2[ 1 ] )
+   nR2 := Max( aRC1[ 1 ], aRC2[ 1 ] )
+   nC1 := Min( aRC1[ 2 ], aRC2[ 2 ] )
+   nC2 := Max( aRC1[ 2 ], aRC2[ 2 ] )
+
+   FOR nR := nR1 TO nR2
+      FOR nC := nC1 TO nC2
+         IF nR >= 1 .AND. nC >= 1 .AND. nR <= Len( aEvalGrid ) .AND. nC <= Len( aEvalGrid[ nR ] )
+            IF ! Empty( aEvalGrid[ nR ][ nC ] )
+               nSum += Val( aEvalGrid[ nR ][ nC ] )
+               nCount++
+            ENDIF
+         ENDIF
+      NEXT
+   NEXT
+
+   DO CASE
+      CASE cFuncName == "SUM" .OR. cFuncName == "SUMA"
+         nResult := nSum
+      CASE cFuncName == "AVERAGE" .OR. cFuncName == "PROMEDIO"
+         nResult := IIF( nCount > 0, nSum / nCount, 0 )
+      CASE cFuncName == "COUNT" .OR. cFuncName == "CONTAR"
+         nResult := nCount
+      OTHERWISE
+         nResult := 0
+         lEvalOk := .F.
+   ENDCASE
+
+RETURN nResult
+
+
+
+
+STATIC FUNCTION NumToStr( n )
+
+   LOCAL c
+
+   IF n == Int( n )
+      c := AllTrim( Str( n, 18, 0 ) )
+   ELSE
+      c := AllTrim( Str( n, 18, 6 ) )
+      while Right( c, 1 ) == "0"
+         c := Left( c, Len( c ) - 1 )
+      ENDDO
+      IF Right( c, 1 ) == "."
+         c := Left( c, Len( c ) - 1 )
+      ENDIF
+   ENDIF
+
+RETURN c
